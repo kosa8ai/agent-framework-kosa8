@@ -14,7 +14,7 @@ pip install agent-framework-kosa8
 
 `agent-framework-tools` is still a beta on PyPI; this package asks for it by version, so `pip` installs it without `--pre`.
 
-Set `KOSA8_API_KEY` to a kosa8 Cloud API key (create one at [app.kosa8.com](https://app.kosa8.com), or run `kosa8 login`). The Starter plan is free, no card. Plans are at [kosa8.com/pricing](https://kosa8.com/pricing/).
+Set `KOSA8_API_KEY` to a kosa8 Cloud API key (create one at [app.kosa8.com](https://app.kosa8.com), or run `kosa8 login`). kosa8 Cloud needs a paid plan: pick one at [kosa8.com/pricing](https://kosa8.com/pricing/).
 
 ## Example
 

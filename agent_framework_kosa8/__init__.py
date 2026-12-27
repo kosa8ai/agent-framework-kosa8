@@ -8,6 +8,6 @@ from __future__ import annotations
 
 from ._shell import Kosa8ShellTool
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = ["Kosa8ShellTool", "__version__"]
